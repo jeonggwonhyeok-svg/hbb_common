@@ -106,8 +106,8 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-pub const RENDEZVOUS_SERVERS: &[&str] = &["rs-ny.onedesk.co.kr"];
-pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";
+pub const RENDEZVOUS_SERVERS: &[&str] = &["turn.tohocoin.com"];
+pub const RS_PUB_KEY: &str = "mzcXkqIjQIqRoukKv3JOIBvLGqPLKdIpH4DkFILnxOo=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
@@ -2521,6 +2521,9 @@ pub mod keys {
     pub const OPTION_ALLOW_AUTO_RECORD_INCOMING: &str = "allow-auto-record-incoming";
     pub const OPTION_ALLOW_AUTO_RECORD_OUTGOING: &str = "allow-auto-record-outgoing";
     pub const OPTION_VIDEO_SAVE_DIRECTORY: &str = "video-save-directory";
+    pub const OPTION_VIDEO_SAVE_DIRECTORY_INCOMING: &str = "video-save-directory-incoming";
+    pub const OPTION_VIDEO_SAVE_DIRECTORY_OUTGOING: &str = "video-save-directory-outgoing";
+    pub const OPTION_SCREENSHOT_SAVE_DIRECTORY: &str = "screenshot-save-directory";
     pub const OPTION_ENABLE_ABR: &str = "enable-abr";
     pub const OPTION_ALLOW_REMOVE_WALLPAPER: &str = "allow-remove-wallpaper";
     pub const OPTION_ALLOW_ALWAYS_SOFTWARE_RENDER: &str = "allow-always-software-render";
@@ -2687,6 +2690,9 @@ pub mod keys {
         OPTION_ALLOW_REMOTE_CM_MODIFICATION,
         OPTION_ALLOW_AUTO_RECORD_OUTGOING,
         OPTION_VIDEO_SAVE_DIRECTORY,
+        OPTION_VIDEO_SAVE_DIRECTORY_INCOMING,
+        OPTION_VIDEO_SAVE_DIRECTORY_OUTGOING,
+        OPTION_SCREENSHOT_SAVE_DIRECTORY,
         OPTION_ENABLE_UDP_PUNCH,
         OPTION_ENABLE_IPV6_PUNCH,
         OPTION_TOUCH_MODE,
